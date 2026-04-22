@@ -1,0 +1,13 @@
+{
+  "name": "demo-sca-app",
+  "version": "1.0.0",
+  "description": "Demo app with vulnerable dependencies",
+  "main": "app.js",
+  "dependencies": {
+    "express": "4.16.0",
+    "lodash": "4.17.11",
+    "jsonwebtoken": "8.1.0",
+    "axios": "0.18.0",
+    "mongoose": "5.2.0"
+  }
+}
